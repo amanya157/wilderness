@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>practice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="name">
+    <div class="epic">
+      <div>
+        <h1>Free Code Camp Survey Form</h1>
+        <p>Thank you for taking your time to help us improve our platform</p>
+      </div>
+
+      <form action="" class="first">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" class="button" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" class="button" />
+
+        <label for="age">Age (optional):</label>
+        <input type="number" id="age" name="age" class="front" />
+
+        <label for="role">Which option best describes your current role:</label>
+        <select id="role" name="role" class="inside">
+          <option value="student">Student</option>
+          <option value="full-time-job">Full Time Job</option>
+          <option value="full-time-learner">Full Time Learner</option>
+          <option value="prefer-not-to-say">Prefer Not to Say</option>
+          <option value="other">Other</option>
+        </select>
+
+        <p>Would you recommend FreeCodeCamp to a friend?</p>
+        <input type="radio" id="radio1" name="recommend" value="definitely" />
+        <label for="radio1">Definitely</label>
+
+        <input type="radio" id="radio2" name="recommend" value="maybe" />
+        <label for="radio2">Maybe</label>
+
+        <input type="radio" id="radio3" name="recommend" value="not-sure" />
+        <label for="radio3">Not Sure</label>
+
+        <label for="feature">What is your favourite feature on FreeCodeCamp?</label>
+        <select id="feature" name="feature" class="inside">
+          <option value="challenges">Challenges</option>
+          <option value="projects">Projects</option>
+          <option value="community">Community</option>
+        </select>
+
+        <p>What would you like to see improved? (Check all that apply)</p>
+        <input type="checkbox" id="checkbox1" name="improve" value="front-end-projects" />
+        <label for="checkbox1">Front-end Projects</label>
+
+        <input type="checkbox" id="checkbox2" name="improve" value="back-end-projects" />
+        <label for="checkbox2">Back-end Projects</label>
+
+        <input type="checkbox" id="checkbox3" name="improve" value="videos" />
+        <label for="checkbox3">Videos</label>
+
+        <input type="checkbox" id="checkbox4" name="improve" value="open-source" />
+        <label for="checkbox4">Open Source Community</label>
+
+        <input type="checkbox" id="checkbox5" name="improve" value="challenges" />
+        <label for="checkbox5">Challenges</label>
+
+        <input type="checkbox" id="checkbox6" name="improve" value="city-meetups" />
+        <label for="checkbox6">City Meetups</label>
+
+        <label for="comment">Any comments or suggestions</label>
+        <textarea id="comment" name="comment" placeholder="Enter your comment..." class="lip"></textarea>
+
+        <input type="submit" value="Submit" class="head" />
+      </form>
+    </div>
+  </div>
+</body>
+</html>

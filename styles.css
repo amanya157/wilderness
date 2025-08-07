@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.name {
+  background-color: blue;
+  min-height: 100vh;
+  padding: 2em;
+}
+
+.epic {
+  max-width: 600px;
+  margin: 2em auto;
+  background-color: skyblue;
+  padding: 2em;
+  border-radius: 10px;
+}
+
+h1 {
+  color: white;
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 0.5em;
+}
+
+p {
+  font-size: 18px;
+  color: white;
+  text-align: center;
+  margin-bottom: 1.5em;
+}
+
+form.first {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  font-size: 18px;
+}
+
+input.button,
+.front,
+.inside,
+textarea.lip {
+  height: 2.5em;
+  border-radius: 5px;
+  border: none;
+  padding: 0.5em;
+  font-size: 1em;
+}
+
+textarea.lip {
+  height: 5em;
+  resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 0.5em;
+  margin-top: 0.5em;
+}
+
+.head {
+  margin-top: 1em;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1em;
+  border-radius: 5px;
+  height: 2.5em;
+  transition: 0.3s ease;
+}
+
+.head:hover {
+  background-color: white;
+  color: green;
+  border: 1px solid green;
+}
+
+/* ✅ RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .epic {
+    margin: 1em;
+    padding: 1.5em;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  form.first {
+    font-size: 16px;
+    gap: 0.75em;
+  }
+
+  input.button,
+  .front,
+  .inside,
+  textarea.lip {
+    font-size: 0.95em;
+    height: 2.2em;
+  }
+
+  .head {
+    height: 2.2em;
+    font-size: 0.95em;
+  }
+}
+
+@media (max-width: 480px) {
+  .epic {
+    margin: 0.5em;
+    padding: 1em;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  form.first {
+    font-size: 14px;
+    gap: 0.5em;
+  }
+
+  input.button,
+  .front,
+  .inside,
+  textarea.lip {
+    font-size: 0.9em;
+    height: 2em;
+  }
+
+  .head {
+    height: 2em;
+    font-size: 0.9em;
+  }
+}
